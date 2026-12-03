@@ -1,0 +1,7 @@
+[
+  {"actor": "svc-deploy", "action": "AssumeRole", "status": "failure"},
+  {"actor": "svc-deploy", "action": "AssumeRole", "status": "failure"},
+  {"actor": "svc-deploy", "action": "AssumeRole", "status": "failure"},
+  {"actor": "svc-deploy", "action": "AssumeRole", "status": "failure"},
+  {"actor": "ops-user", "action": "AttachRolePolicy", "status": "success"}
+]
